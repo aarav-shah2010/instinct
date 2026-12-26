@@ -1,0 +1,17 @@
+{
+  "byHandMinutesEstimated" : 116.685,
+  "costPerRun" : 0,
+  "failures" : 0,
+  "files" : 400,
+  "learnMs" : 129.29900000000001,
+  "modelCalls" : 0,
+  "moved" : 399,
+  "previewMs" : 26.957000000000001,
+  "questions" : 1,
+  "runMs" : 69.277000000000001,
+  "seconds" : 0.5,
+  "tableApplyMs" : 81.372,
+  "tableLearnMs" : 41.024999999999999,
+  "tableRows" : 10000,
+  "undoMs" : 47.639000000000003
+}

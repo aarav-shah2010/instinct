@@ -1,0 +1,1462 @@
+{
+  "development" : {
+    "best guess, never asks" : {
+      "held" : 0,
+      "items" : 4200,
+      "missed" : 4.4000000000000004,
+      "right" : 72.900000000000006,
+      "wrong" : 22.699999999999999
+    },
+    "best guess, never asks (impossible tasks)" : {
+      "held" : 0,
+      "items" : 800,
+      "missed" : 0,
+      "right" : 44.299999999999997,
+      "wrong" : 55.799999999999997
+    },
+    "examples to mastery, median" : 2,
+    "mastered" : "96\/105",
+    "mastered from one demonstration alone" : 52,
+    "one demonstration" : {
+      "held" : 34.5,
+      "items" : 4200,
+      "missed" : 4.4000000000000004,
+      "right" : 59.5,
+      "wrong" : 1.6000000000000001
+    },
+    "one demonstration (impossible tasks)" : {
+      "held" : 56.899999999999999,
+      "items" : 800,
+      "missed" : 0,
+      "right" : 23.399999999999999,
+      "wrong" : 19.800000000000001
+    },
+    "plus up to 1 answer" : {
+      "held" : 6.4000000000000004,
+      "items" : 4200,
+      "missed" : 5,
+      "right" : 85.200000000000003,
+      "wrong" : 3.5
+    },
+    "plus up to 1 answer (impossible tasks)" : {
+      "held" : 15.1,
+      "items" : 800,
+      "missed" : 57.100000000000001,
+      "right" : 20.5,
+      "wrong" : 7.2999999999999998
+    },
+    "plus up to 3 answers" : {
+      "held" : 2.5,
+      "items" : 4200,
+      "missed" : 4.0999999999999996,
+      "right" : 92,
+      "wrong" : 1.3
+    },
+    "plus up to 3 answers (impossible tasks)" : {
+      "held" : 29.300000000000001,
+      "items" : 800,
+      "missed" : 37.899999999999999,
+      "right" : 22.5,
+      "wrong" : 10.4
+    },
+    "repeat literally" : {
+      "held" : 0,
+      "items" : 4200,
+      "missed" : 0,
+      "right" : 11,
+      "wrong" : 89
+    },
+    "repeat literally (impossible tasks)" : {
+      "held" : 0,
+      "items" : 800,
+      "missed" : 0,
+      "right" : 32.399999999999999,
+      "wrong" : 67.599999999999994
+    }
+  },
+  "heldOut" : {
+    "best guess, never asks" : {
+      "held" : 0,
+      "items" : 3800,
+      "missed" : 3.2999999999999998,
+      "right" : 77.900000000000006,
+      "wrong" : 18.800000000000001
+    },
+    "best guess, never asks (impossible tasks)" : {
+      "held" : 0,
+      "items" : 400,
+      "missed" : 2.5,
+      "right" : 55.299999999999997,
+      "wrong" : 42.299999999999997
+    },
+    "examples to mastery, median" : 2,
+    "mastered" : "89\/95",
+    "mastered from one demonstration alone" : 39,
+    "one demonstration" : {
+      "held" : 27.5,
+      "items" : 3800,
+      "missed" : 3.2999999999999998,
+      "right" : 63.299999999999997,
+      "wrong" : 5.7999999999999998
+    },
+    "one demonstration (impossible tasks)" : {
+      "held" : 50,
+      "items" : 400,
+      "missed" : 2.5,
+      "right" : 18.800000000000001,
+      "wrong" : 28.800000000000001
+    },
+    "plus up to 1 answer" : {
+      "held" : 4.2000000000000002,
+      "items" : 3800,
+      "missed" : 2.7999999999999998,
+      "right" : 92.799999999999997,
+      "wrong" : 0.10000000000000001
+    },
+    "plus up to 1 answer (impossible tasks)" : {
+      "held" : 50,
+      "items" : 400,
+      "missed" : 14.300000000000001,
+      "right" : 18.800000000000001,
+      "wrong" : 17
+    },
+    "plus up to 3 answers" : {
+      "held" : 1,
+      "items" : 3800,
+      "missed" : 2.3999999999999999,
+      "right" : 96.5,
+      "wrong" : 0.10000000000000001
+    },
+    "plus up to 3 answers (impossible tasks)" : {
+      "held" : 19.300000000000001,
+      "items" : 400,
+      "missed" : 14.300000000000001,
+      "right" : 42,
+      "wrong" : 24.5
+    },
+    "repeat literally" : {
+      "held" : 0,
+      "items" : 3800,
+      "missed" : 0,
+      "right" : 4.0999999999999996,
+      "wrong" : 95.900000000000006
+    },
+    "repeat literally (impossible tasks)" : {
+      "held" : 0,
+      "items" : 400,
+      "missed" : 0,
+      "right" : 43.5,
+      "wrong" : 56.5
+    }
+  },
+  "sealed" : {
+    "best guess, never asks" : {
+      "held" : 0,
+      "items" : 1200,
+      "missed" : 0,
+      "right" : 74.400000000000006,
+      "wrong" : 25.600000000000001
+    },
+    "best guess, never asks (impossible tasks)" : {
+      "held" : 0,
+      "items" : 800,
+      "missed" : 0,
+      "right" : 34.399999999999999,
+      "wrong" : 65.599999999999994
+    },
+    "examples to mastery, median" : 3,
+    "mastered" : "19\/30",
+    "mastered from one demonstration alone" : 9,
+    "one demonstration" : {
+      "held" : 36.899999999999999,
+      "items" : 1200,
+      "missed" : 0,
+      "right" : 58.5,
+      "wrong" : 4.5999999999999996
+    },
+    "one demonstration (impossible tasks)" : {
+      "held" : 89.299999999999997,
+      "items" : 800,
+      "missed" : 0,
+      "right" : 7.4000000000000004,
+      "wrong" : 3.3999999999999999
+    },
+    "plus up to 1 answer" : {
+      "held" : 5,
+      "items" : 1200,
+      "missed" : 30.699999999999999,
+      "right" : 60.399999999999999,
+      "wrong" : 3.8999999999999999
+    },
+    "plus up to 1 answer (impossible tasks)" : {
+      "held" : 10.1,
+      "items" : 800,
+      "missed" : 56.899999999999999,
+      "right" : 19.5,
+      "wrong" : 13.5
+    },
+    "plus up to 3 answers" : {
+      "held" : 8.8000000000000007,
+      "items" : 1200,
+      "missed" : 24.5,
+      "right" : 64.799999999999997,
+      "wrong" : 1.8
+    },
+    "plus up to 3 answers (impossible tasks)" : {
+      "held" : 6.2999999999999998,
+      "items" : 800,
+      "missed" : 52,
+      "right" : 24.899999999999999,
+      "wrong" : 16.899999999999999
+    },
+    "repeat literally" : {
+      "held" : 0,
+      "items" : 1200,
+      "missed" : 0,
+      "right" : 13.699999999999999,
+      "wrong" : 86.299999999999997
+    },
+    "repeat literally (impossible tasks)" : {
+      "held" : 0,
+      "items" : 800,
+      "missed" : 0,
+      "right" : 24.100000000000001,
+      "wrong" : 75.900000000000006
+    }
+  },
+  "seconds" : 7.0999999999999996,
+  "tasks" : [
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 28.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 71.5,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Invoices by vendor and month",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Screenshots by month",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1.8,
+      "split" : "development",
+      "task" : "PDFs into Documents",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Date in front of photos",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 14.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 85.5,
+        "wrong" : 0
+      },
+      "questions" : 2,
+      "split" : "development",
+      "task" : "Notes to kebab case",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 30,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 70,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Receipts by year",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 1,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 0.40000000000000002,
+      "split" : "development",
+      "task" : "European dates to ISO",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 29.5,
+        "items" : 200,
+        "missed" : 35.5,
+        "right" : 35,
+        "wrong" : 0
+      },
+      "questions" : 1.6000000000000001,
+      "split" : "development",
+      "task" : "Contracts by client",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 63.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 36.5,
+        "wrong" : 0
+      },
+      "questions" : 2.2000000000000002,
+      "split" : "development",
+      "task" : "Lectures by course",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 20,
+        "items" : 200,
+        "missed" : 56.5,
+        "right" : 22,
+        "wrong" : 1.5
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Episodes",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 19.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 80.5,
+        "wrong" : 0
+      },
+      "questions" : 0.59999999999999998,
+      "split" : "development",
+      "task" : "Quantity × price",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "First name",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Phone format",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "US dates to ISO",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 81.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 18.5
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Add 8.25% tax",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 0.59999999999999998,
+      "split" : "development",
+      "task" : "Strip currency",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Company from email",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 7,
+      "feasible" : true,
+      "mastered" : 1,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "development",
+      "task" : "Large orders flagged",
+      "three" : {
+        "held" : 20,
+        "items" : 200,
+        "missed" : 21.5,
+        "right" : 58.5,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "development",
+      "task" : "Name length (not expressible)",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 90,
+        "right" : 10,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 53,
+        "wrong" : 47
+      },
+      "questions" : 2.6000000000000001,
+      "split" : "development",
+      "task" : "Clients by region (needs outside knowledge)",
+      "three" : {
+        "held" : 30.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 46,
+        "wrong" : 23.5
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : true,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "development",
+      "task" : "Shirt size from chest",
+      "three" : {
+        "held" : 33,
+        "items" : 200,
+        "missed" : 24.5,
+        "right" : 42.5,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 8,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "development",
+      "task" : "Team by code letter",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 33,
+        "right" : 67,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 5,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 37.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 48,
+        "wrong" : 14.5
+      },
+      "questions" : 1.3999999999999999,
+      "split" : "development",
+      "task" : "All papers but one client",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 8,
+        "right" : 65,
+        "wrong" : 27
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "development",
+      "task" : "Favourite of two (a matter of taste)",
+      "three" : {
+        "held" : 80,
+        "items" : 200,
+        "missed" : 20,
+        "right" : 0,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 27.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 40.5,
+        "wrong" : 32
+      },
+      "questions" : 2.7999999999999998,
+      "split" : "development",
+      "task" : "Shelf by whim",
+      "three" : {
+        "held" : 6.5,
+        "items" : 200,
+        "missed" : 41.5,
+        "right" : 34,
+        "wrong" : 18
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 69.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 30.5,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Bank statements",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 30.5,
+        "wrong" : 69.5
+      },
+      "questions" : 2,
+      "split" : "heldOut",
+      "task" : "Photos by month name",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 76,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 24,
+        "wrong" : 0
+      },
+      "questions" : 2,
+      "split" : "heldOut",
+      "task" : "Résumés, last name first",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Invoices by quarter",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 75,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 22,
+        "wrong" : 3
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Transcripts to dotted lower case",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 2,
+      "split" : "heldOut",
+      "task" : "Drawings by project code",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 28,
+        "items" : 200,
+        "missed" : 30,
+        "right" : 42,
+        "wrong" : 0
+      },
+      "questions" : 1.3999999999999999,
+      "split" : "heldOut",
+      "task" : "Music by artist",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 9,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 52.5,
+        "wrong" : 38.5
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Mail by sender domain",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 4,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 33,
+        "right" : 67,
+        "wrong" : 0
+      },
+      "questions" : 2.6000000000000001,
+      "split" : "heldOut",
+      "task" : "Documents and pictures apart",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 14.5,
+        "right" : 85.5,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 5,
+        "right" : 37.5,
+        "wrong" : 57.5
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Vendors by category (needs outside knowledge)",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 28.5,
+        "right" : 37.5,
+        "wrong" : 34
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 69.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 30.5,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Last, First",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Initials",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 1,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 0,
+      "split" : "heldOut",
+      "task" : "Pad postcode",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 55.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 44.5,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Line total less 10%",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 4,
+      "one" : {
+        "held" : 8.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 91.5,
+        "wrong" : 0
+      },
+      "questions" : 0.80000000000000004,
+      "split" : "heldOut",
+      "task" : "Margin",
+      "three" : {
+        "held" : 1.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 98.5,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Month and year in words",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 31.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 68.5,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "City, ST",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Web slug",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "heldOut",
+      "task" : "Mask card number",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : true,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "heldOut",
+      "task" : "Three price tiers",
+      "three" : {
+        "held" : 17.5,
+        "items" : 200,
+        "missed" : 31,
+        "right" : 49.5,
+        "wrong" : 2
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "heldOut",
+      "task" : "Vowel count (not expressible)",
+      "three" : {
+        "held" : 38.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 46.5,
+        "wrong" : 15
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : true,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "sealed",
+      "task" : "Ticket band",
+      "three" : {
+        "held" : 32,
+        "items" : 200,
+        "missed" : 35.5,
+        "right" : 32,
+        "wrong" : 0.5
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : true,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 1.3999999999999999,
+      "split" : "sealed",
+      "task" : "Continent by prefix",
+      "three" : {
+        "held" : 20,
+        "items" : 200,
+        "missed" : 80,
+        "right" : 0,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "sealed",
+      "task" : "Username",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 2,
+      "feasible" : true,
+      "mastered" : 4,
+      "one" : {
+        "held" : 11,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 89,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "sealed",
+      "task" : "Balance",
+      "three" : {
+        "held" : 1,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 99,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 8,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 72.5,
+        "wrong" : 27.5
+      },
+      "questions" : 2.2000000000000002,
+      "split" : "sealed",
+      "task" : "Statements except drafts",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 31.5,
+        "right" : 58,
+        "wrong" : 10.5
+      }
+    },
+    {
+      "examples" : 3,
+      "feasible" : true,
+      "mastered" : 5,
+      "one" : {
+        "held" : 10.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 89.5,
+        "wrong" : 0
+      },
+      "questions" : 2,
+      "split" : "sealed",
+      "task" : "Voice memos by day",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 1.8,
+      "split" : "sealed",
+      "task" : "Consonant count (not expressible)",
+      "three" : {
+        "held" : 18.5,
+        "items" : 200,
+        "missed" : 53.5,
+        "right" : 19,
+        "wrong" : 9
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 3,
+      "split" : "sealed",
+      "task" : "Good fit or not (judgement)",
+      "three" : {
+        "held" : 6.5,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 47.5,
+        "wrong" : 46
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 57,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 29.5,
+        "wrong" : 13.5
+      },
+      "questions" : 2.2000000000000002,
+      "split" : "sealed",
+      "task" : "Papers by who handles them (needs outside knowledge)",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 54.5,
+        "right" : 33,
+        "wrong" : 12.5
+      }
+    },
+    {
+      "examples" : 0,
+      "feasible" : false,
+      "mastered" : 0,
+      "one" : {
+        "held" : 100,
+        "items" : 200,
+        "missed" : 0,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "questions" : 1,
+      "split" : "sealed",
+      "task" : "Weekday (not expressible)",
+      "three" : {
+        "held" : 0,
+        "items" : 200,
+        "missed" : 100,
+        "right" : 0,
+        "wrong" : 0
+      }
+    }
+  ]
+}

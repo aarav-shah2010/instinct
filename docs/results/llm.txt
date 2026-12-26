@@ -1,0 +1,2 @@
+qwen3.5:4b on 50 items: right 80.0 wrong 20.0 missed 0.0, median 949 ms, 175 tokens per item
+instinct, same items: right 90.0 wrong 0.0 held 4.0 missed 6.0

@@ -1,0 +1,8 @@
+retrieval, words only        top-1 76.7%  ran directly 60.0%  wrong 16.7%  ran on unrelated 15.0%  1.061 ms
+retrieval + embedding        top-1 75.0%  ran directly 65.0%  wrong 16.7%  ran on unrelated 20.0%  250.477 ms
+shipped: 3 nets + none       top-1 86.7%  ran directly 60.0%  wrong 5.0%  ran on unrelated 0.0%  0.017 ms
+training from scratch: 91.31 ms
+with only two skills: ran directly 60.0%, ran on unrelated 0.0%
+logistic regression          top-1 80.0%  ran directly 56.7%  wrong 1.7%  ran on unrelated 0.0%  0.008 ms
+neural network, 32 hidden    top-1 83.3%  ran directly 73.3%  wrong 5.0%  ran on unrelated 5.0%  0.008 ms
+unseen phrases run directly after 0, 1, 2, 3 corrections per skill: [62.5, 66.7, 79.2, 83.3]

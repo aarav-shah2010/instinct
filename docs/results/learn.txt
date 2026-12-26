@@ -1,0 +1,89 @@
+development  repeat literally         right 11.0  wrong 89.0  held 0.0  missed 0.0
+             impossible tasks:         right 32.4  wrong 67.6  held 0.0  missed 0.0
+development  best guess, never asks   right 72.9  wrong 22.7  held 0.0  missed 4.4
+             impossible tasks:         right 44.3  wrong 55.8  held 0.0  missed 0.0
+development  one demonstration        right 59.5  wrong 1.6  held 34.5  missed 4.4
+             impossible tasks:         right 23.4  wrong 19.8  held 56.9  missed 0.0
+development  plus up to 1 answer      right 85.2  wrong 3.5  held 6.4  missed 5.0
+             impossible tasks:         right 20.5  wrong 7.3  held 15.1  missed 57.1
+development  plus up to 3 answers     right 92.0  wrong 1.3  held 2.5  missed 4.1
+             impossible tasks:         right 22.5  wrong 10.4  held 29.3  missed 37.9
+development mastered 96/105, median examples 2, from one demo alone 52
+    Invoices by vendor and month       1 demo 71.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Screenshots by month               1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    PDFs into Documents                1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 3
+    Date in front of photos            1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Notes to kebab case                1 demo 85.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 3
+    Receipts by year                   1 demo 70.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    European dates to ISO              1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 1
+    Contracts by client                1 demo 35.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 3
+    Lectures by course                 1 demo 36.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 3
+    Episodes                           1 demo 22.0/1.5  3 answers 100.0/0.0  mastered 5/5 in 2
+    Quantity × price                   1 demo 80.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    First name                         1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Phone format                       1 demo 0.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    US dates to ISO                    1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Add 8.25% tax                      1 demo 0.0/18.5  3 answers 100.0/0.0  mastered 5/5 in 2
+    Strip currency                     1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Company from email                 1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Large orders flagged               1 demo 0.0/0.0  3 answers 58.5/0.0  mastered 1/5 in 7
+    Name length (not expressible)      1 demo 0.0/0.0  3 answers 10.0/0.0  mastered 0/5 in 0
+    Clients by region (needs outside k 1 demo 53.0/47.0  3 answers 46.0/23.5  mastered 0/5 in 0
+    Shirt size from chest              1 demo 0.0/0.0  3 answers 42.5/0.0  mastered 0/5 in 0
+    Team by code letter                1 demo 0.0/0.0  3 answers 67.0/0.0  mastered 5/5 in 8
+    All papers but one client          1 demo 48.0/14.5  3 answers 65.0/27.0  mastered 5/5 in 5
+    Favourite of two (a matter of tast 1 demo 0.0/0.0  3 answers 0.0/0.0  mastered 0/5 in 0
+    Shelf by whim                      1 demo 40.5/32.0  3 answers 34.0/18.0  mastered 0/5 in 0
+heldOut      repeat literally         right 4.1  wrong 95.9  held 0.0  missed 0.0
+             impossible tasks:         right 43.5  wrong 56.5  held 0.0  missed 0.0
+heldOut      best guess, never asks   right 77.9  wrong 18.8  held 0.0  missed 3.3
+             impossible tasks:         right 55.3  wrong 42.3  held 0.0  missed 2.5
+heldOut      one demonstration        right 63.3  wrong 5.8  held 27.5  missed 3.3
+             impossible tasks:         right 18.8  wrong 28.8  held 50.0  missed 2.5
+heldOut      plus up to 1 answer      right 92.8  wrong 0.1  held 4.2  missed 2.8
+             impossible tasks:         right 18.8  wrong 17.0  held 50.0  missed 14.3
+heldOut      plus up to 3 answers     right 96.5  wrong 0.1  held 1.0  missed 2.4
+             impossible tasks:         right 42.0  wrong 24.5  held 19.3  missed 14.3
+heldOut mastered 89/95, median examples 2, from one demo alone 39
+    Bank statements                    1 demo 30.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Photos by month name               1 demo 30.5/69.5  3 answers 100.0/0.0  mastered 5/5 in 3
+    Résumés, last name first           1 demo 24.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 3
+    Invoices by quarter                1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Transcripts to dotted lower case   1 demo 22.0/3.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Drawings by project code           1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 3
+    Music by artist                    1 demo 42.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Mail by sender domain              1 demo 52.5/38.5  3 answers 100.0/0.0  mastered 5/5 in 2
+    Documents and pictures apart       1 demo 67.0/0.0  3 answers 85.5/0.0  mastered 5/5 in 4
+    Vendors by category (needs outside 1 demo 37.5/57.5  3 answers 37.5/34.0  mastered 0/5 in 0
+    Last, First                        1 demo 30.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Initials                           1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Pad postcode                       1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 1
+    Line total less 10%                1 demo 44.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Margin                             1 demo 91.5/0.0  3 answers 98.5/0.0  mastered 4/5 in 2
+    Month and year in words            1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    City, ST                           1 demo 68.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Web slug                           1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Mask card number                   1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Three price tiers                  1 demo 0.0/0.0  3 answers 49.5/2.0  mastered 0/5 in 0
+    Vowel count (not expressible)      1 demo 0.0/0.0  3 answers 46.5/15.0  mastered 0/5 in 0
+sealed       repeat literally         right 13.7  wrong 86.3  held 0.0  missed 0.0
+             impossible tasks:         right 24.1  wrong 75.9  held 0.0  missed 0.0
+sealed       best guess, never asks   right 74.4  wrong 25.6  held 0.0  missed 0.0
+             impossible tasks:         right 34.4  wrong 65.6  held 0.0  missed 0.0
+sealed       one demonstration        right 58.5  wrong 4.6  held 36.9  missed 0.0
+             impossible tasks:         right 7.4  wrong 3.4  held 89.3  missed 0.0
+sealed       plus up to 1 answer      right 60.4  wrong 3.9  held 5.0  missed 30.7
+             impossible tasks:         right 19.5  wrong 13.5  held 10.1  missed 56.9
+sealed       plus up to 3 answers     right 64.8  wrong 1.8  held 8.8  missed 24.5
+             impossible tasks:         right 24.9  wrong 16.9  held 6.3  missed 52.0
+sealed mastered 19/30, median examples 3, from one demo alone 9
+    Ticket band                        1 demo 0.0/0.0  3 answers 32.0/0.5  mastered 0/5 in 0
+    Continent by prefix                1 demo 0.0/0.0  3 answers 0.0/0.0  mastered 0/5 in 0
+    Username                           1 demo 100.0/0.0  3 answers 100.0/0.0  mastered 5/5 in 2
+    Balance                            1 demo 89.0/0.0  3 answers 99.0/0.0  mastered 4/5 in 2
+    Statements except drafts           1 demo 72.5/27.5  3 answers 58.0/10.5  mastered 5/5 in 8
+    Voice memos by day                 1 demo 89.5/0.0  3 answers 100.0/0.0  mastered 5/5 in 3
+    Consonant count (not expressible)  1 demo 0.0/0.0  3 answers 19.0/9.0  mastered 0/5 in 0
+    Good fit or not (judgement)        1 demo 0.0/0.0  3 answers 47.5/46.0  mastered 0/5 in 0
+    Papers by who handles them (needs  1 demo 29.5/13.5  3 answers 33.0/12.5  mastered 0/5 in 0
+    Weekday (not expressible)          1 demo 0.0/0.0  3 answers 0.0/0.0  mastered 0/5 in 0

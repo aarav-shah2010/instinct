@@ -1,0 +1,98 @@
+{
+  "elements" : [
+    {
+      "change" : "nothing changed",
+      "instinct" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "position" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "change" : "moved around",
+      "instinct" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "position" : {
+        "refused" : 47.899999999999999,
+        "right" : 6.0999999999999996,
+        "wrong" : 46.100000000000001
+      }
+    },
+    {
+      "change" : "something added above",
+      "instinct" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "position" : {
+        "refused" : 0,
+        "right" : 0,
+        "wrong" : 100
+      }
+    },
+    {
+      "change" : "label reworded",
+      "instinct" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "position" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "change" : "container renamed",
+      "instinct" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "position" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    },
+    {
+      "change" : "element removed",
+      "instinct" : {
+        "refused" : 100,
+        "right" : 0,
+        "wrong" : 0
+      },
+      "position" : {
+        "refused" : 100,
+        "right" : 0,
+        "wrong" : 0
+      }
+    },
+    {
+      "change" : "look-alike added",
+      "instinct" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      },
+      "position" : {
+        "refused" : 0,
+        "right" : 100,
+        "wrong" : 0
+      }
+    }
+  ],
+  "falseAlarms" : 1.5,
+  "noticedAfter" : 5,
+  "seconds" : 0.5
+}

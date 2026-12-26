@@ -1,0 +1,49 @@
+{
+  "logistic regression" : {
+    "msPerPhrase" : 0.012999999999999999,
+    "ranDirectly" : 56.700000000000003,
+    "ranOnUnrelated" : 0,
+    "ranWrong" : 1.7,
+    "top1" : 80
+  },
+  "neural network, 32 hidden" : {
+    "msPerPhrase" : 0.012,
+    "ranDirectly" : 73.299999999999997,
+    "ranOnUnrelated" : 5,
+    "ranWrong" : 5,
+    "top1" : 83.299999999999997
+  },
+  "retrieval + embedding" : {
+    "msPerPhrase" : 364.58300000000003,
+    "ranDirectly" : 65,
+    "ranOnUnrelated" : 20,
+    "ranWrong" : 16.699999999999999,
+    "top1" : 75
+  },
+  "retrieval, words only" : {
+    "msPerPhrase" : 0.45200000000000001,
+    "ranDirectly" : 60,
+    "ranOnUnrelated" : 15,
+    "ranWrong" : 16.699999999999999,
+    "top1" : 76.700000000000003
+  },
+  "seconds" : 28.300000000000001,
+  "shipped: 3 nets + none" : {
+    "msPerPhrase" : 0.021999999999999999,
+    "ranDirectly" : 56.700000000000003,
+    "ranOnUnrelated" : 0,
+    "ranWrong" : 3.2999999999999998,
+    "top1" : 83.299999999999997
+  },
+  "trainMs" : 130.24600000000001,
+  "twoSkills" : {
+    "ranDirectly" : 60,
+    "ranOnUnrelated" : 0
+  },
+  "withFeedback" : [
+    58.299999999999997,
+    63.899999999999999,
+    79.200000000000003,
+    83.299999999999997
+  ]
+}

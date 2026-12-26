@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Instinct</title>
+<meta name="description" content="Rename one file and Instinct works out the rest. Every thread is a rule that explains what you did.">
+<meta name="theme-color" content="#d5e2dc">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="preload" href="fonts/SchibstedGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="loom" aria-hidden="true"></canvas>
+<header id="top">
+  <div id="bar">
+    <button id="home" aria-label="Instinct, start again">Instinct</button>
+    <nav aria-label="What to work on">
+      <button data-world="files">Files</button><button data-world="table">Table</button><button data-world="own">Your own</button><button data-view="skills">Skills</button>
+    </nav>
+  </div>
+  <div id="say">
+    <h1 id="head" tabindex="-1"></h1>
+    <p id="count" aria-live="polite"></p>
+    <div id="columns" role="group" aria-label="Column to fill in" hidden></div>
+  </div>
+</header>
+<main id="main">
+  <ol id="rows"></ol>
+  <section id="drop" hidden></section>
+  <section id="skills" aria-label="Skills" hidden></section>
+</main>
+<footer id="foot">
+  <div id="time" hidden><label for="scrub" id="timeword"></label><div id="track"><div id="cord"></div><input id="scrub" type="range" min="0" max="1" step="1" value="1"></div></div>
+  <p id="note"></p>
+  <input id="called" type="text" aria-label="Skill name" spellcheck="false" hidden>
+  <div id="acts"></div>
+</footer>
+<div id="tip" role="status" hidden></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="command" aria-label="Type a command"><input id="cmd" type="text" placeholder="Type what you want to do" autocomplete="off" spellcheck="false" aria-controls="cmds"><ul id="cmds" role="listbox"></ul></dialog>
+<input id="pick" type="file" multiple hidden>
+<noscript><p style="padding:2rem">Instinct learns in the page itself, so it needs JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

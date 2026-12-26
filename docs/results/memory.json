@@ -1,0 +1,36 @@
+{
+  "correctionApplied" : 100,
+  "corrections" : 74,
+  "nowWrong" : 0,
+  "retrainedFromAll" : [
+    100,
+    100,
+    100,
+    100,
+    100,
+    95,
+    90,
+    95,
+    90
+  ],
+  "seconds" : 6.5,
+  "sequentialNetwork" : [
+    25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "skills" : 46,
+  "stillRight" : 79,
+  "stillRightBySet" : {
+    "development" : 86,
+    "heldOut" : 95.299999999999997,
+    "sealed" : 29.199999999999999
+  },
+  "unchanged" : 100
+}

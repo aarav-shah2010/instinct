@@ -1,0 +1,4 @@
+skills unchanged after learning 37 in a row: 100.0%
+corrections applied 100.0% of 50; right before and still right 92.0% of 741
+first four skills, retrained from all phrases: [95.0, 100.0, 95.0, 100.0, 100.0, 95.0, 95.0, 90.0, 95.0] 
+first four skills, sequential network: [25.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]

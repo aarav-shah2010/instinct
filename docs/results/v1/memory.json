@@ -1,0 +1,30 @@
+{
+  "correctionApplied" : 100,
+  "corrections" : 50,
+  "retrainedFromAll" : [
+    95,
+    100,
+    95,
+    100,
+    100,
+    95,
+    95,
+    90,
+    95
+  ],
+  "seconds" : 27.699999999999999,
+  "sequentialNetwork" : [
+    25,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "skills" : 37,
+  "stillRight" : 92,
+  "unchanged" : 100
+}

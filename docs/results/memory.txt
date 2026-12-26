@@ -1,0 +1,7 @@
+skills unchanged after learning 46 in a row: 100.0%
+corrections applied 100.0% of 74; right before and still right 79.0% of 1183
+  development: still right 86.0% of 515, now done wrongly 0.0%
+  heldOut: still right 95.3% of 449, now done wrongly 0.0%
+  sealed: still right 29.2% of 219, now done wrongly 0.0%
+first four skills, retrained from all phrases: [100.0, 100.0, 100.0, 100.0, 100.0, 95.0, 90.0, 95.0, 90.0] 
+first four skills, sequential network: [25.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]

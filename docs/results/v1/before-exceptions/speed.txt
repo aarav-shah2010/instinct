@@ -1,0 +1,14 @@
+byHandMinutesEstimated 116.685
+costPerRun 0
+failures 0
+files 400
+learnMs 124.106
+modelCalls 0
+moved 399
+previewMs 26.928
+questions 1
+runMs 67.245
+tableApplyMs 83.517
+tableLearnMs 45.287
+tableRows 10000
+undoMs 50.953

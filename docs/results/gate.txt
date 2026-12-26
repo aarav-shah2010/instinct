@@ -1,0 +1,11 @@
+calibration error 0.043 on 9219 items
+  said 0.169 was 0.0 n 245
+  said 0.262 was 0.155 n 252
+  said 0.352 was 0.276 n 156
+  said 0.481 was 0.434 n 1541
+  said 0.572 was 0.6 n 593
+  said 0.637 was 0.582 n 479
+  said 0.752 was 0.787 n 714
+  said 0.851 was 0.932 n 658
+  said 0.984 was 0.957 n 4581
+telling right from wrong on unseen chores (AUROC): ["neural network": 0.844, "logistic regression": 0.852, "raw posterior": 0.858]

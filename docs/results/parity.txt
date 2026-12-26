@@ -1,0 +1,7 @@
+280 lessons, 765 stages, 30600 predictions
+same answer            100.00%
+same act/hold decision 100.00%
+confidence within 0.02 100.00%
+asks the same question 100.00%
+same count of programs 100.00%
+learning time: median 1.3 ms, 95th percentile 9.8 ms

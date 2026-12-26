@@ -1,0 +1,8 @@
+nothing changed          instinct right 100.0 wrong 0.0 refused 0.0   by position right 100.0 wrong 0.0
+moved around             instinct right 100.0 wrong 0.0 refused 0.0   by position right 6.1 wrong 46.1
+something added above    instinct right 100.0 wrong 0.0 refused 0.0   by position right 0.0 wrong 100.0
+label reworded           instinct right 100.0 wrong 0.0 refused 0.0   by position right 100.0 wrong 0.0
+container renamed        instinct right 100.0 wrong 0.0 refused 0.0   by position right 100.0 wrong 0.0
+element removed          instinct right 0.0 wrong 0.0 refused 100.0   by position right 0.0 wrong 0.0
+look-alike added         instinct right 100.0 wrong 0.0 refused 0.0   by position right 100.0 wrong 0.0
+items until noticed, median 5.0; false alarms in 60 healthy items 1.5%

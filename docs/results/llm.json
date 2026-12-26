@@ -1,0 +1,20 @@
+{
+  "instinct" : {
+    "held" : 4,
+    "items" : 50,
+    "missed" : 6,
+    "right" : 90,
+    "wrong" : 0
+  },
+  "llm" : {
+    "held" : 0,
+    "items" : 50,
+    "missed" : 0,
+    "right" : 80,
+    "wrong" : 20
+  },
+  "medianMs" : 949.82500000000005,
+  "model" : "qwen3.5:4b",
+  "seconds" : 57.299999999999997,
+  "tokensPerItem" : 175
+}

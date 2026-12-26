@@ -8,8 +8,8 @@ public struct ProviderSettings: Codable, Hashable, Sendable {
     public var kind: Kind = .none
     public var model = "", endpoint = ""
     public init() {}
-    public var defaultModel: String { switch kind { case .none: ""; case .ollama: "qwen3.5:4b"; case .anthropic: "claude-haiku-5-5"; case .openAICompatible: "" } }
-    public var defaultEndpoint: String { switch kind { case .none: ""; case .ollama: "http://localhost:11434"; case .anthropic: "https://api.anthropic.com"; case .openAICompatible: "" } }
+    public var defaultModel: String { switch kind { case .none: ""; case .ollama: "qwen3.5:4b"; case .anthropic: "claude-sonnet-4-5-20250929"; case .openAICompatible: "gpt-4o-mini" } }
+    public var defaultEndpoint: String { switch kind { case .none: ""; case .ollama: "http://localhost:11434"; case .anthropic: "https://api.anthropic.com"; case .openAICompatible: "https://api.openai.com" } }
 }
 
 public struct NameSuggestion: Codable, Hashable, Sendable { public var name: String; public var phrases: [String] }
@@ -41,8 +41,8 @@ public struct Provider: Sendable {
         case .ollama: path = "api/chat"; body["stream"] = false; body["think"] = false; body["format"] = Self.schema
         case .anthropic:
             guard let key, !key.isEmpty else { throw InstinctError.refused("Add your API key in Settings.") }
-            path = "v1/messages"; headers["x-api-key"] = key; headers["anthropic-version"] = "2026-10-21"
-            body["max_tokens"] = 1024; body["output_config"] = ["format": ["type": "json_schema", "schema": Self.schema]]
+            path = "v1/messages"; headers["x-api-key"] = key; headers["anthropic-version"] = "2023-06-01"
+            body["max_tokens"] = 1024; body["system"] = "Respond with valid JSON matching {\"name\": string, \"phrases\": string[]} only."
         case .openAICompatible:
             path = "v1/chat/completions"; if let key, !key.isEmpty { headers["authorization"] = "Bearer \(key)" }
             body["response_format"] = ["type": "json_schema", "json_schema": ["name": "suggestion", "strict": true, "schema": Self.schema]]

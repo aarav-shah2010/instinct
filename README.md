@@ -2,6 +2,9 @@
 
 # Instinct
 
+> **Live Demo:** [aarav-instinct.vercel.app](https://aarav-instinct.vercel.app) — Live in-browser version-space thread loom + OpenAI/Claude BYOK
+
+
 **Teach your Mac anything by doing it once.**
 
 Rename one file the way you like it. Instinct works out the rule, shows you what it would do to every other file, and asks when it isn't sure. It learns on your Mac in about a tenth of a second, without a language model, an account or a network connection.

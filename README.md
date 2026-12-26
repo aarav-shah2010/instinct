@@ -125,3 +125,7 @@ After about four lessons, its first guess for a simulated person was right 87–
 [Launch post](docs/launch.md), [How it learns](docs/how-it-learns.md), [Performance](docs/performance.md), [Safety](docs/safety.md), [Landscape and sources](docs/landscape.md), [Contributing](CONTRIBUTING.md)
 
 MIT licence. The typeface is [Schibsted Grotesk](web/fonts/OFL.txt), under the SIL Open Font License.
+
+---
+
+Author: [Aarav Shah](https://github.com/aarav-shah2010) (`aarav-shah2010`)
